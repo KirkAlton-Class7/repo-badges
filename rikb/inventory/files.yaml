@@ -1,0 +1,15 @@
+revision: 50574648f670e564bb6cc308f5e33b8b8e0f29eb
+total: 19
+root_landmarks:
+  - README.md
+file_groups:
+  - extension: .svg
+    count: 9
+    kind: SVG
+  - extension: .png
+    count: 5
+    kind: PNG
+  - extension: .md
+    count: 2
+    kind: Markdown
+reproduce: git ls-tree -r --name-only <revision>
